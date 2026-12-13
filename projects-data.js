@@ -16,7 +16,7 @@ window.PORTFOLIO_PROJECTS = [
     shortName: 'SecureVote',
     shortNote:
       'Ethereum smart-contract e-voting platform combining facial biometric authentication and multi-factor verification to eliminate duplicate voting.',
-    image: 'assets/images/project-securevote.svg',
+    image: 'assets/images/project-securevote.png',
     description:
       'SecureVote is a blockchain-based electronic voting system designed to improve election security, transparency, and reliability. It uses Ethereum smart contracts to securely record votes and prevent duplicate voting, paired with facial authentication and multi-factor verification.',
     features: [
@@ -42,7 +42,7 @@ window.PORTFOLIO_PROJECTS = [
     shortName: 'AI Job Platform',
     shortNote:
       'Intelligent recruitment & job-matching application with role-based dashboards, CRUD workflows, and preference-driven recommendations.',
-    image: 'assets/images/project-ai-job.svg',
+    image: 'assets/images/project-ai-job.png',
     description:
       'The AI Job Platform connects job seekers with recruiters through organized job listings, application tracking, user profiles, and intelligent job recommendation features based on candidate preferences.',
     features: [
@@ -63,7 +63,7 @@ window.PORTFOLIO_PROJECTS = [
     shortName: 'Personal Portfolio',
     shortNote:
       'Modern, responsive developer portfolio built to present technical skills, projects, education, certifications, and networking links.',
-    image: 'assets/images/project-portfolio.svg',
+    image: 'assets/images/project-portfolio.png',
     description:
       'A personal portfolio website developed to showcase technical skills, projects, education, certifications, and professional achievements with modern UI, responsive layouts, smooth navigation, and interactive visual elements.',
     features: [
@@ -88,7 +88,7 @@ window.PORTFOLIO_PROJECTS = [
     shortName: 'AI Digital Evidence Analyzer',
     shortNote:
       'Django DRF & React forensics platform enabling secure document/image uploads and automated OCR text extraction from digital evidence.',
-    image: 'assets/images/project-forensics.svg',
+    image: 'assets/images/project-forensics.png',
     description:
       'AI Digital Evidence Analyzer assists with digital evidence analysis by allowing document and image uploads, secure Django REST Framework processing, OCR-based text extraction, and a responsive React frontend.',
     features: [
@@ -107,7 +107,34 @@ window.PORTFOLIO_PROJECTS = [
       }
     ]
   }
-
+,{
+    id: 'xp-game-store',
+    number: '05',
+    title: 'XP — Digital Game Store UI',
+    shortName: 'XP Game Store',
+    shortNote:
+      'Modern digital game store interface featuring curated game showcases, clean grid layouts, and responsive browsing.',
+    image: 'assets/images/project-xp.png',
+    description:
+      'XP is a sleek digital game store front-end design crafted for browsing titles, exploring featured releases, and navigating game categories with a clean, responsive layout.',
+    features: [
+      'Featured game hero banners and store showcase.',
+      'Structured game catalog grid with pricing and tags.',
+      'Clean navigation and category filtering layout.',
+      'Responsive UI design built using Bootstrap components and grid system.'
+    ],
+    tech: ['HTML5', 'CSS3', 'Bootstrap', 'UI/UX Design'],
+    links: [
+      {
+        label: 'Live Demo ↗',
+        url: 'https://alinshas.github.io/XP/'
+      },
+      {
+        label: 'GitHub ↗',
+        url: 'https://github.com/ALINSHAS/XP'
+      }
+    ]
+  }
   /*
   // ---- FUTURE PROJECT TEMPLATE (Uncomment & edit to add) ----
   ,{
