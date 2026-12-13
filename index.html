@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ALINSHA S — Python Full Stack Developer | Software Engineer | UI/UX Designer</title>
+  <meta name="description" content="Portfolio of Alinsha S — Python Full Stack Developer, Software Engineer, and UI/UX Designer." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@600;700&family=Noto+Sans+Malayalam:wght@600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 4-Step Multilingual Intro Animation (Single-line on all devices, no loading bar) -->
+  <div id="intro-loader" class="intro-loader" aria-hidden="true">
+    <div class="intro-word-stage">
+      <span class="intro-word active" data-step="0">ALINSHA S</span>
+      <span class="intro-word" data-step="1" lang="ml">അലിൻഷാ എസ്സ്</span>
+      <span class="intro-word" data-step="2" lang="hi">अलिन्शा एस</span>
+      <span class="intro-word" data-step="3">ALINSHA S</span>
+    </div>
+  </div>
+
+  <!-- Smooth Ambient Light Background + Interactive Slow-Moving Particle Dots -->
+  <div class="smooth-bg" aria-hidden="true">
+    <div class="bg-orb orb-a" id="orb-a"></div>
+    <div class="bg-orb orb-b" id="orb-b"></div>
+    <div class="bg-orb orb-c" id="orb-c"></div>
+    <canvas id="particle-bg-canvas"></canvas>
+  </div>
+
+  <header class="top-navbar">
+    <a href="#hero" class="logo" aria-label="Go to Home">
+      <span class="logo-name">ALINSHA S</span>
+    </a>
+
+    <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+      <a href="#hero" class="nav-item active" data-target="hero">Home</a>
+      <a href="#about" class="nav-item" data-target="about">About</a>
+      <a href="#skills" class="nav-item" data-target="skills">Skills</a>
+      <a href="#projects" class="nav-item" data-target="projects">Projects</a>
+      <a href="#experience" class="nav-item" data-target="experience">Experience</a>
+      <a href="#publications" class="nav-item" data-target="publications">Publication</a>
+      <a href="#certificates" class="nav-item" data-target="certificates">Certificates</a>
+      <a href="#contact" class="nav-item" data-target="contact">Contact</a>
+    </nav>
+
+    <div class="nav-right">
+      <div class="index-badge" aria-live="polite">
+        <span id="scroll-progress">01 / 08</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Unique Floating Touch Pill Dock for Android & Touch Devices -->
+  <nav class="touch-dock" id="touch-dock" aria-label="Touch Navigation Dock">
+    <div class="touch-dock-track">
+      <a href="#hero" class="touch-pill active" data-target="hero"><span>01</span>Home</a>
+      <a href="#about" class="touch-pill" data-target="about"><span>02</span>About</a>
+      <a href="#skills" class="touch-pill" data-target="skills"><span>03</span>Skills</a>
+      <a href="#projects" class="touch-pill" data-target="projects"><span>04</span>Projects</a>
+      <a href="#experience" class="touch-pill" data-target="experience"><span>05</span>Exp</a>
+      <a href="#publications" class="touch-pill" data-target="publications"><span>06</span>Paper</a>
+      <a href="#certificates" class="touch-pill" data-target="certificates"><span>07</span>Certs</a>
+      <a href="#contact" class="touch-pill" data-target="contact"><span>08</span>Contact</a>
+    </div>
+  </nav>
+
+  <!-- Page-by-Page Snap Container -->
+  <main id="snap-container">
+    <!-- 01 / 08: HOME -->
+    <section id="hero" class="snap-section hero-section">
+      <div class="hero-center">
+        <h1 class="hero-name">ALINSHA S</h1>
+        <p class="hero-roles">
+          PYTHON FULL STACK DEVELOPER <span>|</span> SOFTWARE ENGINEER <span>|</span> UI/UX DESIGNER
+        </p>
+        <a href="#about" class="scroll-explore" id="scroll-explore-btn">
+          <span>Scroll to Explore</span>
+          <span class="arrow-down" aria-hidden="true">↓</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 02 / 08: ABOUT ME -->
+    <section id="about" class="snap-section">
+      <div class="section-inner">
+        <div class="section-tag">02 // ABOUT ME</div>
+        <h2 class="section-heading">About Me</h2>
+
+        <div class="surface-card about-card">
+          <p>
+A Computer Science graduate with a specialization in <strong>Python Full Stack Development and UI/UX Design</strong>, focused on developing robust, scalable, and high-performance web applications. Proficient in <strong>Python, Django, Django REST Framework, React, JavaScript, and MySQL</strong>, with practical experience in backend development, REST API integration, database management, and responsive frontend development.
+</p>
+<br>
+<p>
+Possesses a strong understanding of <strong>software engineering principles, application architecture, and modern web technologies</strong>. Interested in applying technical expertise to solve complex problems, build reliable software systems, and develop innovative solutions, with a particular focus on <strong>Artificial Intelligence, Machine Learning, and Blockchain technologies</strong>.
+</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / 08: SKILLS -->
+    <section id="skills" class="snap-section">
+      <div class="section-inner">
+        <div class="section-tag">03 // TECHNICAL SKILLS</div>
+        <h2 class="section-heading">My Tech Stack</h2>
+
+        <div class="skills-columns">
+          <div class="surface-card skill-list-card">
+            <h3>Frontend &amp; UI/UX</h3>
+            <ul class="skill-bullets">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>React.js</li>
+              <li>Bootstrap</li>
+              <li>Tailwind CSS</li>
+              <li>Responsive Web Design</li>
+              <li>Figma</li>
+              <li>Wireframing &amp; Prototyping</li>
+            </ul>
+          </div>
+
+          <div class="surface-card skill-list-card">
+            <h3>Backend &amp; APIs</h3>
+            <ul class="skill-bullets">
+              <li>Python</li>
+              <li>Django</li>
+              <li>Django REST Framework (DRF)</li>
+              <li>RESTful APIs</li>
+            </ul>
+          </div>
+
+          <div class="surface-card skill-list-card">
+            <h3>Databases &amp; Blockchain</h3>
+            <ul class="skill-bullets">
+              <li>MySQL</li>
+              <li>SQLite</li>
+              <li>SQL</li>
+              <li>Solidity</li>
+              <li>Ethereum</li>
+              <li>Web3.js</li>
+              <li>Ganache</li>
+              <li>Smart Contracts</li>
+            </ul>
+          </div>
+
+          <div class="surface-card skill-list-card">
+            <h3>Tools</h3>
+            <ul class="skill-bullets">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Postman</li>
+              <li>VS Code</li>
+              <li>Figma</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / 08: PROJECTS (Tall Rectangle 3D Flip Cards, No Suit Symbols) -->
+    <section id="projects" class="snap-section">
+      <div class="section-inner">
+        <div class="section-head-row">
+          <div>
+            <div class="section-tag">04 // PROJECTS</div>
+            <h2 class="section-heading">Featured Projects</h2>
+          </div>
+          <span class="flip-hint-note desktop-only">Hover card to flip</span>
+          <span class="flip-hint-note touch-only">Tap card to flip · Tap Popup for full view</span>
+        </div>
+
+        <div class="deck-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- 05 / 08: EXPERIENCE -->
+    <section id="experience" class="snap-section">
+      <div class="section-inner">
+        <div class="section-tag">05 // EXPERIENCE</div>
+        <h2 class="section-heading">Experience</h2>
+
+        <div class="surface-card exp-card">
+          <div class="exp-header">
+            <div>
+              <h3>Python Full Stack Development Trainee</h3>
+              <p class="exp-org">Luminar Technolab, Kochi</p>
+            </div>
+            <span class="exp-date">June 2026 – Present</span>
+          </div>
+
+          <ul class="exp-bullets">
+            <li>Developed and deployed full-stack web applications using Python, Django, Django REST Framework, and React.js through hands-on sprint projects.</li>
+            <li>Built and tested RESTful APIs with authentication and role-based access control, validating request/response workflows using Postman.</li>
+            <li>Designed relational database schemas and optimized ORM queries in MySQL and SQLite for reliable backend data management.</li>
+            <li>Created responsive, mobile-first React.js frontends using HTML5, CSS3, JavaScript, and Bootstrap with seamless REST API integration.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / 08: PUBLICATION -->
+    <section id="publications" class="snap-section">
+      <div class="section-inner">
+        <div class="section-tag">06 // PUBLICATION</div>
+        <h2 class="section-heading">Research Publication</h2>
+
+        <div class="surface-card pub-card">
+          <div class="pub-top">
+            <span class="pub-badge">IJERT · Volume 15, Issue 02</span>
+            <span class="pub-date">February 2026</span>
+          </div>
+          <h3>
+            SecureVote: Enhancing Electoral Integrity through Blockchain and Biometric Multi-Factor Authentication
+          </h3>
+          <p class="pub-journal">
+            Published in <strong>International Journal of Engineering Research &amp; Technology (IJERT)</strong>
+          </p>
+          <a href="https://www.ijert.org/securevote-enhancing-electoral-integrity-through-blockchain-and-biometric-multi-factor-authentication-ijertv15is020850" target="_blank" rel="noopener noreferrer" class="action-btn">
+            Read Publication ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 / 08: EDUCATION & CERTIFICATES (Improved Layout) -->
+    <section id="certificates" class="snap-section">
+      <div class="section-inner">
+        <div class="section-tag">07 // EDUCATION &amp; CERTIFICATES</div>
+        <h2 class="section-heading">Education &amp; Certifications</h2>
+
+        <div class="edu-cert-wrap">
+          <div class="surface-card edu-box">
+            <div class="edu-top">
+              <span class="edu-badge">B.TECH DEGREE</span>
+              <span class="edu-year">2022 – 2026</span>
+            </div>
+            <h3>Bachelor of Technology (B.Tech) in Computer Science and Engineering</h3>
+            <p class="edu-college">College of Engineering Kottarakkara</p>
+            <p class="edu-uni">APJ Abdul Kalam Technological University (KTU)</p>
+          </div>
+
+          <div class="certs-wrapper">
+            <div class="certs-subhead">
+              <h3>Verified Certifications</h3>
+            </div>
+            <div class="cert-grid">
+              <div class="surface-card cert-item"><span class="cert-num">01</span><div><strong>Python Basic</strong><small>HackerRank</small></div></div>
+              <div class="surface-card cert-item"><span class="cert-num">02</span><div><strong>Revisiting OOP</strong><small>CodeSignal</small></div></div>
+              <div class="surface-card cert-item"><span class="cert-num">03</span><div><strong>Generative AI</strong><small>Databricks</small></div></div>
+              <div class="surface-card cert-item"><span class="cert-num">04</span><div><strong>Prompt Engineering with GitHub Copilot</strong><small>Microsoft &amp; Simplilearn</small></div></div>
+              <div class="surface-card cert-item"><span class="cert-num">05</span><div><strong>Introduction to Software Engineering</strong><small>IBM Coursera</small></div></div>
+              <div class="surface-card cert-item"><span class="cert-num">06</span><div><strong>Foundation of Electric &amp; Hybrid Vehicles</strong><small>TECHMAGI / IIT Delhi</small></div></div>
+              <div class="surface-card cert-item"><span class="cert-num">07</span><div><strong>Self Driving Electric Vehicles</strong><small>TECHMAGI / IIT Kharagpur</small></div></div>
+              <div class="surface-card cert-item"><span class="cert-num">08</span><div><strong>Basics of AutoCAD &amp; SketchUP</strong><small>TECHMAGI / IIT Kharagpur</small></div></div>
+              <div class="surface-card cert-item"><span class="cert-num">09</span><div><strong>Git &amp; GitHub Workshop</strong><small>FOSS VJCET</small></div></div>
+              <div class="surface-card cert-item"><span class="cert-num">10</span><div><strong>Future of Full Stack Development</strong><small>GUVI</small></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 / 08: CONTACT & IMPROVED FOOTER -->
+    <section id="contact" class="snap-section contact-footer-section">
+      <div class="section-inner contact-footer-wrap">
+        <div class="contact-block">
+          <div class="section-tag">08 // CONTACT</div>
+          <h2 class="section-heading">Get in Touch</h2>
+          <p class="contact-lead">
+            Open to Python Full Stack Developer, Software Engineer, and UI/UX Designer roles.
+          </p>
+
+          <div class="minimal-contact-links">
+            <a href="mailto:alinshaalinsha@gmail.com" class="surface-card contact-link-card" id="email-copy-link">
+              <div class="c-icon" aria-hidden="true">✉</div>
+              <span class="c-label">Email</span>
+              <strong>alinshaalinsha@gmail.com</strong>
+              <span class="c-arrow" id="email-copy-status">email ↗</span>
+            </a>
+
+            <a href="https://linkedin.com/in/alinsha-s" target="_blank" rel="noopener noreferrer" class="surface-card contact-link-card">
+              <div class="c-icon" aria-hidden="true">in</div>
+              <span class="c-label">LinkedIn</span>
+              <strong>linkedin.com/in/alinsha-s</strong>
+              <span class="c-arrow">Connect ↗</span>
+            </a>
+
+            <a href="https://github.com/ALINSHAS" target="_blank" rel="noopener noreferrer" class="surface-card contact-link-card">
+              <div class="c-icon" aria-hidden="true">&lt;/&gt;</div>
+              <span class="c-label">GitHub</span>
+              <strong>github.com/ALINSHAS</strong>
+              <span class="c-arrow">View Code ↗</span>
+            </a>
+          </div>
+        </div>
+
+        <footer class="site-footer surface-card">
+          <div class="footer-left">
+            <div class="footer-logo">
+              <div>
+                <strong>ALINSHA S</strong>
+                <small>Kollam, Kerala, India · Python Full Stack &amp; UI/UX</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-nav">
+            <a href="#hero" data-target="hero">Home</a>
+            <a href="#about" data-target="about">About</a>
+            <a href="#skills" data-target="skills">Skills</a>
+            <a href="#projects" data-target="projects">Projects</a>
+            <a href="#certificates" data-target="certificates">Certificates</a>
+            <a href="#hero" class="back-top-btn" data-target="hero">Top ↑</a>
+          </div>
+
+          <div class="footer-copy">
+            © 2026 ALINSHA S
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Details Popup Modal -->
+  <div class="project-modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="pm-title" aria-hidden="true">
+    <div class="pm-dialog">
+      <div class="pm-header">
+        <div>
+          <span class="pm-num" id="pm-num">01</span>
+          <h3 id="pm-title">Project Title</h3>
+        </div>
+        <button type="button" class="pm-close" id="pm-close" aria-label="Close popup">✕</button>
+      </div>
+      <div class="pm-body">
+        <img id="pm-img" src="" alt="" />
+        <p id="pm-desc"></p>
+        <h4>Key Features</h4>
+        <ul id="pm-features"></ul>
+        <h4>Technologies</h4>
+        <div class="pm-tech" id="pm-stack"></div>
+        <div class="pm-links" id="pm-links"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="copy-toast" id="copy-toast" role="status" aria-live="polite"></div>
+
+  <script src="projects-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
